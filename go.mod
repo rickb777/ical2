@@ -1,15 +1,15 @@
 module github.com/rickb777/ical2
 
-go 1.26.0
+go 1.27
 
 require (
 	github.com/magefile/mage v1.17.2
-	github.com/rickb777/date/v2 v2.5.1
+	github.com/rickb777/date/v2 v2.9.0
 )
 
 require (
-	github.com/govalues/decimal v0.1.36 // indirect
-	github.com/rickb777/period v1.3.0 // indirect
+	github.com/asp24/decimal v0.2.1 // indirect
+	github.com/rickb777/period v1.4.0 // indirect
 	github.com/rickb777/plural/v2 v2.1.1 // indirect
 )
 
