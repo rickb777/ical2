@@ -9,7 +9,7 @@ require (
 
 require (
 	github.com/asp24/decimal v0.2.1 // indirect
-	github.com/rickb777/period v1.4.0 // indirect
+	github.com/rickb777/period v1.5.0 // indirect
 	github.com/rickb777/plural/v2 v2.1.1 // indirect
 )
 
